@@ -1,0 +1,7 @@
+com\cinemagenta\modelo\Pelicula.class
+com\cinemagenta\vista\CarteleraFrame$2.class
+com\cinemagenta\vista\CarteleraFrame.class
+com\cinemagenta\Cinemagenta.class
+com\cinemagenta\dao\PeliculaDAO.class
+com\cinemagenta\vista\CarteleraFrame$1.class
+com\cinemagenta\conexion\conexionDB.class
